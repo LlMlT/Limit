@@ -11,7 +11,7 @@ My journey in engineering has led me to develop a passion for cybersecurity, and
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
+| SIEM Implementation and Log Analysis          | <a href="https://github.com/LlMlT/Android-Malware-Analysis-/tree/main">Android Malware Analysis</a>|
 | Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
 | Security Automation with Shuffle SOAR         | SOC Automation Lab|
 | Incident Response Planning and Execution      | SOC Automation Lab|
@@ -47,5 +47,5 @@ My journey in engineering has led me to develop a passion for cybersecurity, and
 </div>
 
 ## Projects
-- Detection Lab
+- <a href="https://github.com/LlMlT/Android-Malware-Analysis-/tree/main">Android Malware Analysis</a>
 - SOC Automation Project
